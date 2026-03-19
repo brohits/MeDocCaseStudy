@@ -1,0 +1,11 @@
+PLACEHOLDER - Replace with actual image
+
+Hash filename: 3c28cbd252340cfb2173fa175350fa333fc3662f.png
+What it is: Tata 1mg logo
+Location: Section 1.1 - Project Overview (Competitive Analysis)
+
+TO REPLACE:
+1. Right-click on Tata 1mg logo in Figma Make case study
+2. Save image as: 3c28cbd252340cfb2173fa175350fa333fc3662f.png
+3. Put it here: /public/assets/
+4. Delete this .txt file

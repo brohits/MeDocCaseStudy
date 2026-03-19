@@ -1,0 +1,169 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                   PRINTABLE EXPORT CHECKLIST                       ║
+║                   Print this and check off!                        ║
+╚════════════════════════════════════════════════════════════════════╝
+
+INSTRUCTIONS: 
+1. Open your MeDoc case study in Figma Make
+2. Scroll through and save images as you check them off
+3. Right-click each image → "Save image as..."
+4. Use exact filenames shown below
+
+════════════════════════════════════════════════════════════════════
+
+📂 /public/assets/ (ROOT FOLDER - 4 files)
+
+□ profile-photo.png
+   └─ Location: Section 1.1, your circular photo next to name
+
+□ tata1mg-logo.png
+   └─ Location: Section 1.1, competitive analysis box
+
+□ pharmeasy-logo.png
+   └─ Location: Section 1.1, competitive analysis box
+
+□ navbar.png
+   └─ Location: Section 3.7, bottom navigation bar design
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/flows/ (2 files)
+
+□ medicine-flow.png
+   └─ Location: Section 4.1, medicine searching to purchasing diagram
+
+□ doctor-flow.png
+   └─ Location: Section 4.1, doctor searching to appointment diagram
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/sitemaps/ (5 files)
+
+□ doctor-info-flow.png
+   └─ Location: Section 4.2, first sitemap (doctor appointment)
+
+□ home-menu-flow.png
+   └─ Location: Section 4.2, second sitemap (home navigation)
+
+□ doctor-menu-flow.png
+   └─ Location: Section 4.2, third sitemap (doctor menu)
+
+□ medicine-purchase-flow.png
+   └─ Location: Section 4.2, fourth sitemap (medicine purchase)
+
+□ sitemap-full.png
+   └─ Location: Section 4.2, full sitemap if you have one large diagram
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/wireframes/ (6 files)
+
+□ wireframe-home.png
+   └─ Location: Section 4.3, home screen wireframe
+
+□ wireframe-doctor.png
+   └─ Location: Section 4.3, doctor screen wireframe
+
+□ wireframe-medicine-default.png
+   └─ Location: Section 4.3, medicine screen (default/top view)
+
+□ wireframe-medicine-scrolled.png
+   └─ Location: Section 4.3, medicine screen (scrolled down)
+
+□ wireframe-doctor-appt-default.png
+   └─ Location: Section 4.3, doctor appointment (default/top view)
+
+□ wireframe-doctor-appt-scrolled.png
+   └─ Location: Section 4.3, doctor appointment (scrolled down)
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/hifi/ (6 files)
+
+□ hifi-home.png
+   └─ Location: Section 5.1, home screen (colorful, high-fidelity)
+
+□ hifi-medicine.png
+   └─ Location: Section 5.1, medicine screen (high-fidelity)
+
+□ hifi-profile.png
+   └─ Location: Section 5.1, profile screen
+
+□ hifi-book-appointment.png
+   └─ Location: Section 5.1, book appointment screen
+
+□ hifi-doctor-list.png
+   └─ Location: Section 5.1, doctor list screen
+
+□ hifi-consultation-completed.png
+   └─ Location: Section 5.1, consultation completed screen
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/medicine-flow/ (7 files)
+
+These appear in sequence in Section 5.2:
+
+□ flow-medicine-search.png
+   └─ Step 1: Home/Search screen
+
+□ flow-medicine-list.png
+   └─ Step 2: List of medicines
+
+□ flow-medicine-detail.png
+   └─ Step 3: Medicine details page
+
+□ flow-order-summary.png
+   └─ Step 4: Order summary/cart
+
+□ flow-payment.png
+   └─ Step 5: Payment screen
+
+□ flow-order-confirmed.png
+   └─ Step 6: Order confirmed screen
+
+□ flow-track-order.png
+   └─ Step 7: Track order screen
+
+════════════════════════════════════════════════════════════════════
+
+PROGRESS TRACKER:
+
+Profile & Logos:    □ Done (4 files)
+Flows:              □ Done (2 files)
+SiteMaps:           □ Done (5 files)
+Wireframes:         □ Done (6 files)
+Hi-Fi Screens:      □ Done (6 files)
+Medicine Flow:      □ Done (7 files)
+
+TOTAL: ____ / 31 files completed
+
+════════════════════════════════════════════════════════════════════
+
+NEXT STEPS AFTER SAVING ALL IMAGES:
+
+□ Delete all .txt placeholder files in /public/assets/ folders
+□ Open /src/app/App.tsx
+□ Comment out figma:asset imports (lines 14-49)
+□ Uncomment local imports (lines 53-88)
+□ Run: npm install
+□ Run: npm run dev
+□ Test: All images should load! 🎉
+
+════════════════════════════════════════════════════════════════════
+
+TIPS:
+• Save images in order from top to bottom of your page
+• Use exact filenames (lowercase, hyphens, .png extension)
+• Put each file in the correct folder
+• Some images might look similar - check the section label
+• Wireframes = gray/simple, Hi-Fi = colorful/detailed
+
+════════════════════════════════════════════════════════════════════
+
+📝 NOTES:
+
+
+
+
+════════════════════════════════════════════════════════════════════

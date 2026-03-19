@@ -1,0 +1,75 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                    QUICK SWITCH GUIDE                              ║
+║              Figma Make → Local Development                        ║
+╚════════════════════════════════════════════════════════════════════╝
+
+AFTER YOU DOWNLOAD:
+
+┌────────────────────────────────────────────────────────────────────┐
+│ STEP 1: Export Images (31 total)                                  │
+└────────────────────────────────────────────────────────────────────┘
+
+From Figma Make, right-click and save images to:
+
+/public/assets/
+  ├── profile-photo.png
+  ├── tata1mg-logo.png
+  ├── pharmeasy-logo.png
+  ├── navbar.png
+  │
+  ├── /flows/
+  │   ├── medicine-flow.png
+  │   └── doctor-flow.png
+  │
+  ├── /sitemaps/
+  │   ├── doctor-info-flow.png
+  │   ├── home-menu-flow.png
+  │   ├── doctor-menu-flow.png
+  │   ├── medicine-purchase-flow.png
+  │   └── sitemap-full.png
+  │
+  ├── /wireframes/  (6 files)
+  │   └── wireframe-*.png
+  │
+  ├── /hifi/  (6 files)
+  │   └── hifi-*.png
+  │
+  └── /medicine-flow/  (7 files)
+      └── flow-*.png
+
+┌────────────────────────────────────────────────────────────────────┐
+│ STEP 2: Switch Imports in /src/app/App.tsx                        │
+└────────────────────────────────────────────────────────────────────┘
+
+Find the imports section (lines 4-90)
+
+COMMENT OUT THESE:
+// ---------- FIGMA MAKE IMPORTS ----------
+import profilePhoto from 'figma:asset/...';
+import tata1mgLogo from 'figma:asset/...';
+// ... (select all and press Ctrl+/ or Cmd+/)
+
+UNCOMMENT THESE:
+// ---------- LOCAL IMPORTS ----------
+// import profilePhoto from '/assets/profile-photo.png';
+// import tata1mgLogo from '/assets/tata1mg-logo.png';
+// ... (select all and press Ctrl+/ or Cmd+/)
+
+┌────────────────────────────────────────────────────────────────────┐
+│ STEP 3: Run Project                                               │
+└────────────────────────────────────────────────────────────────────┘
+
+npm install
+npm run dev
+
+Done! 🎉
+
+╔════════════════════════════════════════════════════════════════════╗
+║ KEYBOARD SHORTCUT FOR COMMENTS:                                   ║
+║ • Windows/Linux: Ctrl + /                                         ║
+║ • Mac: Cmd + /                                                     ║
+║                                                                    ║
+║ Select multiple lines and press the shortcut to toggle comments!  ║
+╚════════════════════════════════════════════════════════════════════╝
+
+MORE DETAILS: See DOWNLOAD_INSTRUCTIONS.md

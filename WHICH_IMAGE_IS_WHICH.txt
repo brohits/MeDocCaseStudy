@@ -1,0 +1,138 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║              IMAGES: HOW TO KNOW WHICH IS WHICH                 ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+
+🎯 THE SIMPLE ANSWER:
+
+Just look at your case study page and match what you SEE to the 
+filenames below. The page shows sections in order from top to bottom!
+
+
+════════════════════════════════════════════════════════════════════
+
+📱 WHAT YOU SEE ON YOUR PAGE → WHAT TO NAME IT
+
+────────────────────────────────────────────────────────────────────
+
+AT THE TOP (Section 1.1):
+
+  • Your circular photo next to your name
+    👉 Save as: profile-photo.png
+
+  • Tata 1mg company logo  
+    👉 Save as: tata1mg-logo.png
+
+  • PharmEasy company logo
+    👉 Save as: pharmeasy-logo.png
+
+────────────────────────────────────────────────────────────────────
+
+IN SECTION 3.7 (Style Design):
+
+  • Picture of bottom navigation bar
+    👉 Save as: navbar.png
+
+────────────────────────────────────────────────────────────────────
+
+IN SECTION 4.1 (User Flows):
+
+  • Flowchart about medicine
+    👉 Save as: medicine-flow.png
+
+  • Flowchart about doctor
+    👉 Save as: doctor-flow.png
+
+────────────────────────────────────────────────────────────────────
+
+IN SECTION 4.2 (SiteMap):
+
+You'll see 4-5 sitemap diagrams. Just save them in order:
+
+  • First sitemap → doctor-info-flow.png
+  • Second sitemap → home-menu-flow.png
+  • Third sitemap → doctor-menu-flow.png
+  • Fourth sitemap → medicine-purchase-flow.png
+  • Big full sitemap (if you have one) → sitemap-full.png
+
+────────────────────────────────────────────────────────────────────
+
+IN SECTION 4.3 (Wireframes - gray simple screens):
+
+  • Home screen (gray) → wireframe-home.png
+  • Doctor screen (gray) → wireframe-doctor.png
+  • Medicine screen top → wireframe-medicine-default.png
+  • Medicine screen scrolled → wireframe-medicine-scrolled.png
+  • Appointment screen top → wireframe-doctor-appt-default.png
+  • Appointment screen scrolled → wireframe-doctor-appt-scrolled.png
+
+────────────────────────────────────────────────────────────────────
+
+IN SECTION 5.1 (Hi-Fi Screens - colorful detailed screens):
+
+  • Home screen (colorful) → hifi-home.png
+  • Medicine screen (colorful) → hifi-medicine.png
+  • Profile screen → hifi-profile.png
+  • Book appointment screen → hifi-book-appointment.png
+  • Doctor list screen → hifi-doctor-list.png
+  • Consultation completed screen → hifi-consultation-completed.png
+
+────────────────────────────────────────────────────────────────────
+
+IN SECTION 5.2 (Medicine Flow - 7 screens showing steps):
+
+This is a sequence showing medicine purchase steps 1-7:
+
+  • Step 1 (Search/Home) → flow-medicine-search.png
+  • Step 2 (List) → flow-medicine-list.png
+  • Step 3 (Details) → flow-medicine-detail.png
+  • Step 4 (Cart/Summary) → flow-order-summary.png
+  • Step 5 (Payment) → flow-payment.png
+  • Step 6 (Confirmed) → flow-order-confirmed.png
+  • Step 7 (Track) → flow-track-order.png
+
+════════════════════════════════════════════════════════════════════
+
+
+💡 PRO TIP:
+
+1. Open this file side-by-side with your case study page
+2. Scroll through your page from top to bottom
+3. When you see an image, find it in the list above
+4. Right-click → "Save image as..." → use that filename
+5. Save to the correct folder (see DOWNLOAD_INSTRUCTIONS.md)
+
+
+════════════════════════════════════════════════════════════════════
+
+
+📁 QUICK FOLDER REFERENCE:
+
+  Root images (4):        /public/assets/
+  Flows (2):              /public/assets/flows/
+  SiteMaps (5):           /public/assets/sitemaps/
+  Wireframes (6):         /public/assets/wireframes/
+  Hi-Fi (6):              /public/assets/hifi/
+  Medicine Flow (7):      /public/assets/medicine-flow/
+
+
+════════════════════════════════════════════════════════════════════
+
+
+✅ CAN'T TELL IMAGES APART?
+
+  Gray/simple screens = Wireframes
+  Colorful/detailed screens = Hi-Fi
+  Diagrams with boxes/arrows = Flows or SiteMaps
+  7 screens in sequence = Medicine Flow
+
+
+════════════════════════════════════════════════════════════════════
+
+
+That's it! Just match what you SEE to what's in this list! 🎉
+
+
+More detailed help: IMAGE_IDENTIFICATION_GUIDE.md

@@ -1,0 +1,11 @@
+PLACEHOLDER - Replace with actual image
+
+Hash filename: c916b42faa88ad302c8ca88edc4bcb0c648eae53.png
+What it is: Navigation bar design (bottom nav)
+Location: Section 3.7 - Style Design: Layout & Navigation
+
+TO REPLACE:
+1. Right-click on navbar image in Figma Make case study (Section 3.7)
+2. Save image as: c916b42faa88ad302c8ca88edc4bcb0c648eae53.png
+3. Put it here: /public/assets/
+4. Delete this .txt file

@@ -1,0 +1,181 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           IMAGE EXPORT CHECKLIST - HASH FILENAMES                ║
+║              Print this & check off as you save!                 ║
+╚══════════════════════════════════════════════════════════════════╝
+
+✨ NO RENAMING NEEDED! Just keep the original hash filenames! ✨
+
+════════════════════════════════════════════════════════════════════
+
+INSTRUCTIONS:
+1. Open MeDoc case study in Figma Make
+2. Right-click each image
+3. "Save image as..." with original hash name
+4. Put in correct folder
+5. Check off below!
+
+════════════════════════════════════════════════════════════════════
+
+📂 /public/assets/ (ROOT FOLDER - 4 FILES)
+
+□ ff7fded74461348fcd1238b77ab9f44827b6b932.png
+  └─ Section 1.1: Your profile photo (circular)
+
+□ 3c28cbd252340cfb2173fa175350fa333fc3662f.png
+  └─ Section 1.1: Tata 1mg logo
+
+□ 3a649cefb2b0649c6068ad15a1c15018cc6d7261.png
+  └─ Section 1.1: PharmEasy logo
+
+□ c916b42faa88ad302c8ca88edc4bcb0c648eae53.png
+  └─ Section 3.7: Navigation bar design
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/flows/ (2 FILES)
+
+□ 8bd63e485928264ab4bad398cab5619f3302db4b.png
+  └─ Section 4.1: Medicine flow diagram
+
+□ 8371ac09dfb35aaefe6e369834fa1159c19be6e2.png
+  └─ Section 4.1: Doctor flow diagram
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/sitemaps/ (5 FILES)
+
+□ 8aa82081867943e441ef17045119c10c875ec97f.png
+  └─ Section 4.2: Doctor info flow (1st sitemap)
+
+□ 596098c35374de1c1e689bb4365aad499941f916.png
+  └─ Section 4.2: Home menu flow (2nd sitemap)
+
+□ 5d28b1b2217251f964c97fb9cd1769fa883fed16.png
+  └─ Section 4.2: Doctor menu flow (3rd sitemap)
+
+□ 9e21b125626c002f5fd3c43577dbae0cf47205c4.png
+  └─ Section 4.2: Medicine purchase flow (4th sitemap)
+
+□ 100e041cf1d57cd9fbc7df249220e028b76a43c9.png
+  └─ Section 4.2: Full sitemap (if you have one big diagram)
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/wireframes/ (6 FILES)
+
+□ 29f990c80a00edc19695138a51a60e7b6d2a3f8d.png
+  └─ Section 4.3: Home screen wireframe (gray)
+
+□ dcf3272b2e204e6f4dae40bce05885ea85e8862c.png
+  └─ Section 4.3: Doctor screen wireframe (gray)
+
+□ 8606ed54ab3c3e4066c5c1260093b4719ddea55d.png
+  └─ Section 4.3: Medicine screen - default/top view
+
+□ ee5a49ed384ac2bea25c7b74f2baac0d46a6c84f.png
+  └─ Section 4.3: Medicine screen - scrolled down
+
+□ cd23f74e75228d66a623f1bd4880e06e1c8b29e0.png
+  └─ Section 4.3: Doctor appointment - default/top view
+
+□ 4809b05a6c4815f473c9c8ed78ddd4733f523166.png
+  └─ Section 4.3: Doctor appointment - scrolled down
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/hifi/ (6 FILES)
+
+□ dbee118319747f502f7dc1bfc3403bf38648c5ee.png
+  └─ Section 5.1: Home screen (high-fidelity, colorful)
+
+□ eaeebc543e0a5a53652902866c9ca8c778f3cb21.png
+  └─ Section 5.1: Medicine screen (high-fidelity)
+
+□ a16eaa6f5d9eb7b6f6658b925e70dc94bebe313f.png
+  └─ Section 5.1: Profile screen
+
+□ 14929c3a9cf6bec9dca506fc1d78f2223288b359.png
+  └─ Section 5.1: Book appointment screen
+
+□ 39ef9445fe5abd8a28bae3d0babbb11ced755f1f.png
+  └─ Section 5.1: Doctor list screen
+
+□ 6d58679e02c09bc1100dafd1fad245c698769993.png
+  └─ Section 5.1: Consultation completed screen
+
+────────────────────────────────────────────────────────────────────
+
+📂 /public/assets/medicine-flow/ (7 FILES)
+
+These appear in sequence in Section 5.2:
+
+□ dbee118319747f502f7dc1bfc3403bf38648c5ee.png
+  └─ Step 1: Home/Search screen
+
+□ b82d60c3bae4281430b71b1375ac953f637c57b1.png
+  └─ Step 2: Medicine list screen
+
+□ eaeebc543e0a5a53652902866c9ca8c778f3cb21.png
+  └─ Step 3: Medicine detail page
+
+□ 01c14bb8cb74dbf592da8ef0a67ea630010fe2ca.png
+  └─ Step 4: Order summary/cart
+
+□ 88cdcaf64b55dc7bab5891db70cea2867db95b51.png
+  └─ Step 5: Payment screen
+
+□ 445b64ce8f85bf985edf6d2331df25c80340ded8.png
+  └─ Step 6: Order confirmed screen
+
+□ 531e82ae4f7b663ab62357a27022652a0556f4e3.png
+  └─ Step 7: Track order screen
+
+════════════════════════════════════════════════════════════════════
+
+PROGRESS TRACKER:
+
+Root folder (/assets/):          □ Done (4/4 files)
+Flows folder:                    □ Done (2/2 files)
+SiteMaps folder:                 □ Done (5/5 files)
+Wireframes folder:               □ Done (6/6 files)
+Hi-Fi folder:                    □ Done (6/6 files)
+Medicine Flow folder:            □ Done (7/7 files)
+
+TOTAL FILES SAVED: _____ / 31
+
+════════════════════════════════════════════════════════════════════
+
+✅ AFTER SAVING ALL IMAGES:
+
+□ Delete all .txt placeholder files in /public/assets/
+□ Open /src/app/App.tsx
+□ Comment out figma:asset imports (lines 14-49)
+□ Uncomment local /assets imports (lines 53-88)
+□ Save App.tsx
+□ Run: npm install
+□ Run: npm run dev
+□ Open: http://localhost:5173/
+□ Verify all images load! 🎉
+
+════════════════════════════════════════════════════════════════════
+
+💡 QUICK TIPS:
+
+✓ Browser auto-fills the hash filename when you "Save as..."
+✓ Some hashes appear twice (home screen in both hifi + medicine-flow)
+✓ Just save them to both folders where needed
+✓ Follow page order: Section 1.1 → 5.2
+✓ Wireframes = gray, Hi-Fi = colorful
+✓ Takes ~10 minutes total!
+
+════════════════════════════════════════════════════════════════════
+
+📝 NOTES:
+
+
+
+
+════════════════════════════════════════════════════════════════════
+
+TIME ESTIMATE: 10-15 minutes total ⏱️
+YOU GOT THIS! 🚀

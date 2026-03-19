@@ -1,0 +1,11 @@
+PLACEHOLDER - Replace with actual image
+
+Hash filename: ff7fded74461348fcd1238b77ab9f44827b6b932.png
+What it is: Your profile photo (circular)
+Location: Section 1.1 - Project Overview
+
+TO REPLACE:
+1. Right-click on your profile photo in Figma Make case study
+2. Save image as: ff7fded74461348fcd1238b77ab9f44827b6b932.png
+3. Put it here: /public/assets/
+4. Delete this .txt file

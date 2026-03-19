@@ -1,0 +1,11 @@
+PLACEHOLDER - Replace with actual image
+
+Hash filename: 3a649cefb2b0649c6068ad15a1c15018cc6d7261.png
+What it is: PharmEasy logo
+Location: Section 1.1 - Project Overview (Competitive Analysis)
+
+TO REPLACE:
+1. Right-click on PharmEasy logo in Figma Make case study
+2. Save image as: 3a649cefb2b0649c6068ad15a1c15018cc6d7261.png
+3. Put it here: /public/assets/
+4. Delete this .txt file
